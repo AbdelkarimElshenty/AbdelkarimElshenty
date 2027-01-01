@@ -1,3 +1,3 @@
-Penetration Testing | Web & Network Security | AI/LLM Security
+α Penetration Testing | Web & Network Security | AI/LLM Security
 
-🔬 Researching Zero-Knowledge Proofs & Privacy-Preserving Distributed Systems
+β Researching Zero-Knowledge Proofs & Privacy-Preserving Distributed Systems
